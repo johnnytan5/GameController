@@ -9,7 +9,7 @@ penalties:
     incremental: false
   illegalPositioning:
     duration:
-      secs: 45
+      secs: 15
       nanos: 0
     incremental: false
   motionInSet:
@@ -19,49 +19,49 @@ penalties:
     incremental: false
   motionInStop:
     duration:
-      secs: 45
+      secs: 15
       nanos: 0
-    incremental: true
+    incremental: false
   localGameStuck:
     duration:
-      secs: 45
+      secs: 15
       nanos: 0
     incremental: false
   incapableRobot:
     duration:
-      secs: 45
+      secs: 15
       nanos: 0
     incremental: false
   pickedUp:
     duration:
-      secs: 45
+      secs: 15
       nanos: 0
     incremental: false
   ballHolding:
     duration:
-      secs: 45
+      secs: 15
       nanos: 0
-    incremental: true
+    incremental: false
   leavingTheField:
     duration:
-      secs: 45
+      secs: 15
       nanos: 0
-    incremental: true
+    incremental: false
   playingWithArmsHands:
     duration:
-      secs: 45
+      secs: 15
       nanos: 0
-    incremental: true
+    incremental: false
   pushing:
     duration:
-      secs: 45
+      secs: 15
       nanos: 0
-    incremental: true
+    incremental: false
   cautioned:
     duration:
-      secs: 45
+      secs: 15
       nanos: 0
-    incremental: true
+    incremental: false
   sentOff:
     duration:
       secs: 0
@@ -73,7 +73,7 @@ penalties:
       nanos: 0
     incremental: false
 penaltyDurationIncrement:
-  secs: 10
+  secs: 0
   nanos: 0
 setPlays:
   noSetPlay:
