@@ -2,11 +2,11 @@
   number: 0
   fieldPlayerColors: [red, blue, yellow, black, white, green, orange, purple, brown, gray]
   goalkeeperColors: [blue, yellow, black, white, green, orange, purple, brown, gray, red]
-- name: NUbots
+- name: Team Brazil
   number: 1
-  fieldPlayerColors: [blue, white]
-  goalkeeperColors: [blue, white]
-- name: Bold Hearts
+  fieldPlayerColors: [red, blue, yellow, black, white, green, orange, purple, brown, gray]
+  goalkeeperColors: [blue, yellow, black, white, green, orange, purple, brown, gray, red]
+- name: Team Robotedge & Bartlab
   number: 2
   fieldPlayerColors: [red, blue, yellow, black, white, green, orange, purple, brown, gray]
   goalkeeperColors: [blue, yellow, black, white, green, orange, purple, brown, gray, red]
